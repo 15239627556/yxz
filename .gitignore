@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtualenv (created by scripts/install.sh)
+.venv/
+
+# Scrapy runtime artifacts
+.scrapy/
+crawls/
+httpcache/
+*.log
+
+# Downloaded images / local data
+images/
