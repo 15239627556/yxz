@@ -1,0 +1,11 @@
+# Pinned to a version set compatible with this codebase.
+# The spider uses Scrapy's classic start_requests() entry point, which was
+# removed in Scrapy 2.13 (replaced by the async start()). Scrapy 2.12.x is the
+# last series that runs this code unchanged, and it requires an older Twisted
+# (the newest Twisted dropped twisted.internet._sslverify._setAcceptableProtocols).
+Scrapy==2.12.0
+Twisted==24.11.0
+scrapy-redis==0.9.1
+beautifulsoup4==4.15.0
+pymongo==4.17.0
+Pillow==12.3.0
